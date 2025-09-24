@@ -1,0 +1,10 @@
+create schema netology;
+
+create table netology.PERSONS (
+name VARCHAR(255),
+surname VARCHAR(255),
+age INT,
+phone_number VARCHAR(20),
+city_of_living VARCHAR(255),
+primary key (name, surname, age)
+);
